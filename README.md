@@ -1,2 +1,66 @@
-# HR-Attrition-ML-Analysis-2
-Employee attrition prediction using Machine Learning and data analytics to identify key factors affecting workforce retention.
+# 👩‍💼 Employee Attrition Prediction Using Machine Learning
+
+## 📌 Project Overview
+
+This project analyzes employee data to predict employee attrition using Machine Learning techniques.
+The aim is to help organizations understand factors responsible for employee turnover.
+
+---
+
+## 🎯 Objectives
+
+* Clean HR dataset
+* Perform exploratory data analysis
+* Identify attrition patterns
+* Train classification models
+* Predict employee resignation risk
+
+---
+
+## 🛠️ Tools & Technologies
+
+* Python
+* Pandas
+* NumPy
+* Seaborn
+* Matplotlib
+* Scikit-learn
+
+---
+
+## 📊 Dataset Features
+
+* Age
+* Department
+* Salary
+* Job Satisfaction
+* Work Environment
+* Attrition
+* 
+## 🤖 Machine Learning Models
+
+* Logistic Regression
+* Random Forest Classifier
+## 📈 Analysis Performed
+
+* Correlation Heatmap
+* Attrition Distribution
+* Feature Importance Analysis
+
+## ✅ Results
+
+Random Forest classifier successfully identified important features influencing employee attrition such as job satisfaction and income level.
+
+## 🚀 How to Run
+
+1. Clone repository
+2. Open notebook in Google Colab
+3. Run all cells
+
+## 📷 Dashboard & Visualizations
+
+(Add screenshots inside images folder)
+## 👩‍💻 Author
+
+**Tanya Sarwan**
+Aspiring Data Scientist | Machine Learning | Data Analytics
