@@ -46,6 +46,8 @@ The aim is to help organizations understand factors responsible for employee tur
 * Correlation Heatmap
 * Attrition Distribution
 * Feature Importance Analysis
+  
+pip install -r requirements.txt
 
 ## ✅ Results
 
