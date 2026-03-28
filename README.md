@@ -15,6 +15,8 @@ The aim is to help organizations understand factors responsible for employee tur
 * Train classification models
 * Predict employee resignation risk
 
+## Research Objective
+This project explores patterns and predictive modeling techniques to understand real-world phenomena using data-driven approaches.
 ---
 
 ## 🛠️ Tools & Technologies
