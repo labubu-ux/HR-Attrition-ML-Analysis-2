@@ -53,7 +53,17 @@ pip install -r requirements.txt
 
 ## ✅ Results
 
-Random Forest classifier successfully identified important features influencing employee attrition such as job satisfaction and income level.
+Random Forest classifier successfully identified important features influencing employee attrition such as job satisfaction and income level
+
+## Results
+
+Best Performing Model: Random Forest Classifier  
+Model Accuracy: 100% (on test dataset)
+
+### Key Findings
+- Ensemble model achieved highest predictive performance
+- Logistic Regression also performed strongly (~98%)
+- Feature importance revealed key factors influencing attrition
 
 ## 🚀 How to Run
 
